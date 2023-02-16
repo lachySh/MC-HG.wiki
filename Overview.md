@@ -38,7 +38,7 @@ messages:
 
 The plugin will auto generate an `arenas` folder inside the `plugins/MC-HG` directory. Open this up and view the samples. I have also put them here for your convenience (up to date as of (16/02/23)):
 
-**Randomly generated world**
+**Randomly generated world (this must be named random.yml)**
 ```yaml
 details:
   name: "Randomly Generated Map" # Display name for voting and notifications
