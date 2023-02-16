@@ -1,1 +1,3 @@
-Welcome to the MC-HG wiki!
+MC-HG was a gamemode hosted by MCPVP which peaked in popularity back in 2011-2013. Back then, 120 player servers would be filled up in a matter of minutes to play this gamemode. There's not much of this scene left, but I look back fondly on this era of Minecraft, which is why I decided to make a plugin which emulates (and improves upon) what was done back then.
+
+Please see the sidebar for more information
