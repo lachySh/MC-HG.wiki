@@ -1,5 +1,3 @@
-# MC-HG Wiki
-
 ## Installation
 
 I haven't yet made a Spigot plugin page for this so you'll have to build the JAR yourself :)
