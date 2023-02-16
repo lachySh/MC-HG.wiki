@@ -90,3 +90,16 @@ worlds:
   random:
     biome-provider: {your-biome-provider-plugin-name}
 ```
+
+## Other configuration
+
+* I have always left my default world as `world`. This works since it doesn't interact with the arenas or lobby
+
+### Known bugs
+
+* **Server crashing on autosave.** Set this in `bukkit.yaml`
+```yaml
+ticks-per:
+  autosave: -1
+```
+
